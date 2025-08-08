@@ -1,0 +1,101 @@
+.td {
+  color: #87888c;
+  font-size: 20px;
+}
+td {
+  color: white;
+}
+.progress {
+  height: 3px !important;
+  margin-top: 10px !important;
+}
+.one {
+  width: 70%;
+  background-color: #fcb859 !important;
+  margin-left: 0px;
+}
+.two {
+  width: 60%;
+  background-color: #a9dfd8 !important;
+  margin-left: 0px;
+}
+.three {
+  width: 50%;
+  background-color: #28aef3 !important;
+  margin-left: 0px;
+}
+.four {
+  width: 40%;
+  background-color: #f2c8ed !important;
+  margin-left: 0px;
+}
+button {
+  border-radius: 5px !important;
+  padding-left: 10px;
+  padding-right: 10px;
+  color: white;
+  background: transparent;
+  border: none;
+}
+.btn1 {
+  border: 1px solid #fcb859;
+  color: #fcb859;
+
+  background: rgba(252, 184, 89, 0.12);
+}
+.btn2 {
+  border: 1px solid #a9dfd8;
+  color: #a9dfd8;
+  background: rgba(169, 223, 216, 0.12);
+}
+.btn3 {
+  border: 1px solid #28aef3;
+  color: #28aef3;
+  background: rgba(169, 223, 216, 0.12);
+}
+.btn4 {
+  border: 1px solid #f2c8ed;
+  color: #f2c8ed;
+  background: rgba(242, 200, 237, 0.12);
+}
+tbody,
+td,
+tfoot,
+th,
+thead,
+tr {
+  border-color: #2b2b36 !important;
+}
+@media (max-width: 1200px) {
+  .td {
+    font-size: 16px;
+  }
+  .td1 {
+    font-size: 14px;
+  }
+  .product {
+    font-size: 19px !important;
+
+    margin-bottom: 20px;
+  }
+  .graph--2 {
+    font-size: 19px !important;
+    margin-bottom: 46px;
+  }
+  .Graph3-data {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+  .Graph3-right:after {
+    display: none;
+  }
+  .Graph3-right h1 {
+    font-size: 11px;
+  }
+  .inner {
+    font-size: 12px !important;
+  }
+  .Graph3-left h1 {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,188 @@
+.card {
+  margin-top: 40px;
+  background: #171821 !important;
+  border: none !important;
+}
+.card-section {
+  background: #21222d;
+  border-radius: 20px;
+  padding: 20px;
+}
+.card h1 {
+  color: white;
+  text-align: start;
+  font-size: 25px;
+}
+.card h2 {
+  color: #a0a0a0;
+  text-align: start;
+  font-size: 16px;
+  margin-top: 20px;
+}
+.card-section {
+  margin-top: 5px;
+  border-radius: 15px;
+}
+.card-box-1 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 44px;
+  padding-bottom: 23px;
+}
+.card-box {
+  width: 24%;
+  background: #171821;
+  border-radius: 11.8246px;
+  height: 200px;
+  color: white;
+  text-align: start;
+}
+.card-data h6 {
+  text-align: start;
+}
+.card-data span {
+  text-align: start;
+}
+.span1 {
+  color: #feb95a !important;
+}
+.span2 {
+  color: #a9dfd8 !important;
+}
+.span3 {
+  color: #f2c8ed !important;
+}
+.span4 {
+  color: #20aef3 !important;
+}
+.card-box img {
+  width: auto;
+}
+.box img {
+  width: 30px;
+  height: 30px;
+}
+.card-data h1 {
+  color: white;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 40px;
+  margin-top: 30px;
+}
+@media (max-width: 1400px) {
+  .space {
+    width: 20%;
+  }
+  .Graph3-right:after {
+    right: -15px;
+  }
+  .card-box-1 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    padding-bottom: 7px;
+    flex-wrap: wrap;
+  }
+  .card-box {
+    width: 48% !important;
+    margin-top: 20px;
+  }
+  .card h1 {
+    font-size: 12px;
+  }
+  .dot1 {
+    width: 8px;
+    height: 8px;
+    margin-right: 6px;
+    margin-top: 3px;
+  }
+  .dot2 {
+    width: 8px;
+    height: 8px;
+    margin-right: 6px;
+    margin-top: 3px;
+  }
+  .graph1-data {
+    padding-left: 30px;
+    padding-right: 10px;
+  }
+  .card-section2 {
+    margin-top: 150px;
+  }
+  .Graph3-data {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+  .space {
+    width: 15%;
+  }
+}
+@media (max-width: 1200px) {
+  .card-box-1 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+    padding-bottom: 7px;
+    flex-wrap: wrap;
+  }
+  .card-section {
+    padding: 15px;
+  }
+  .card-data h1 {
+    font-size: 16px;
+    margin-top: 5px;
+  }
+  .card-data h6 {
+    font-size: 14px;
+    margin-top: -8px;
+  }
+  .card-box {
+    width: 48%;
+    background: #171821;
+    border-radius: 11.8246px;
+    height: 160px;
+    color: white;
+    text-align: start;
+    margin-top: 15px;
+  }
+  .graph1-right h1 {
+    font-size: 14px;
+  }
+  .graph1-left h1 {
+    font-size: 14px;
+  }
+  .dot1 {
+    width: 8px;
+    height: 8px;
+    margin-right: 6px;
+    margin-top: 3px;
+  }
+  .dot2 {
+    width: 8px;
+    height: 8px;
+    margin-right: 6px;
+    margin-top: 3px;
+  }
+  .graph1-data {
+    padding-left: 10px;
+    padding-right: 22px;
+    width: 100%;
+  }
+  .card-section2 {
+    margin-top: 100px;
+  }
+  .card h2 {
+    color: #a0a0a0;
+    text-align: start;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+}
+@media (max-width: 575px) {
+  .card-box {
+    width: 100% !important;
+  }
+  .space {
+    width: 30%;
+  }
+}
